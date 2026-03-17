@@ -14,3 +14,19 @@ pagina_de_teste_simples/
 ├── about.html      # Página "Sobre mim"
 ├── style.css       # Estilos da aplicação
 └── assets/         # Imagens e ícones utilizados
+
+🛠️ Tecnologias Utilizadas
+
+HTML5
+CSS3
+Google Fonts (Krona One e Montserrat)
+
+
+🎯 Objetivos de Aprendizado
+
+Estruturação semântica de páginas HTML
+Uso de CSS externo para separação de responsabilidades
+Aplicação de Flexbox para layout
+Uso de variáveis CSS (:root)
+Organização de arquivos e boas práticas iniciais
+Publicação de projeto no GitHub
